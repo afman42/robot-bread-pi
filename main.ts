@@ -192,8 +192,9 @@ for(const [x,y] of [[341,174],[422,174],[630,296]]) {
 }
 
 // Flour patches and a handprint, not a second prop.
-ellipse(397,503,27,9,cream,.68,-.15);
-ellipse(383,506,13,7,cream,.8);
+// Broad, near-white forehead smudge survives thumbnail downsampling.
+ellipse(397,503,38,13,rgb('fffdf5'),.95,-.15);
+ellipse(378,509,19,10,rgb('fffdf5'),.9);
 ellipse(638,615,10,5,cream,.8,.15);
 ellipse(363,581,9,15,cream,.65);
 ellipse(306,426,11,7,cream,.8);
